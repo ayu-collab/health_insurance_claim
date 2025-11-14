@@ -1,0 +1,9 @@
+pandas
+sqlalchemy
+psycopg2-binary
+jupyterlab
+ydata-profiling
+python-dotenv
+matplotlib
+plotly
+streamlit     
