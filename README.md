@@ -5,7 +5,7 @@ This project performs end-to-end data analysis on a synthetic Health Insurance C
 ---
 
 ##  Project Structure
-
+```
 Health_insurance_claim/
 ├── data/
 │ ├── raw/
@@ -22,7 +22,7 @@ Health_insurance_claim/
 │ └── enhanced_claims_profile.html
 ├── requirements.txt
 └── README.md
-
+```
 ---
 
 ##  Project Workflow
@@ -93,22 +93,22 @@ Key analyses:
 ---
 ### How to Run
 ### 1. Install dependencies
-\`\`\`bash
+```
 pip install -r requirements.txt
-\`\`\`
+```
 
 ### 2. Open the project notebooks in order
-\`\`\`text
+```
 notebooks/01_data_profiling.ipynb
 notebooks/02_data_cleaning.ipynb
 notebooks/03_EDA.ipynb
 notebooks/04_duckdb_analysis.ipynb
-\`\`\`
+```
 
 ### 3. View processed outputs
-\`\`\`text
+```
 data/processed/
-\`\`\`
+```
 ---
 ##  Results & Outputs
 
